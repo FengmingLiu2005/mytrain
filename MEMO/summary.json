@@ -1,0 +1,88 @@
+{
+  "last_updated": "20260311",
+
+  "profile": {
+    "age": 21,
+    "height_cm": 177,
+    "weight_kg": 118.3,
+    "weight_date": "20260309",
+    "bmr_kcal": 2189,
+    "allergies": ["banana", "eggplant", "spinach"],
+    "location": "Sapporo, Hokkaido",
+    "morning_habit": "iced coffee (black)"
+  },
+
+  "training_conditions": {
+    "gym": "24H gym available",
+    "home_equipment": ["12kg kettlebell", "20kg kettlebell", "resistance bands", "yoga mat", "foam roller"],
+    "strength_cycle": {
+      "order": ["胸(Chest)", "肩(Shoulder)", "背(Back)", "腿(Legs)"],
+      "rule": "Strictly follow this order without exception. 胸→肩→背→腿→胸→肩→...",
+      "note": "训练数据中的'肩颈'训练即为肩部训练，与肩部训练无区别"
+    },
+    "rugby": {
+      "start_date": "20260329",
+      "schedule": "Every Sunday, ~2 hours"
+    },
+    "skiing": {
+      "available_from": "20260316",
+      "available_until": "20260425",
+      "school_starts": "20260404",
+      "before_school_rule": "At least 2-3 times per week or more. Can be half-day or full-day.",
+      "after_school_rule": "Saturdays only.",
+      "full_day_rule": "On full-day skiing days, do NOT schedule any other training.",
+      "half_day_rule": "Half-day skiing days may still include other training."
+    }
+  },
+
+  "training_cycle_state": {
+    "last_strength_date": "20260310",
+    "last_strength_type": "背(Back)",
+    "last_output_date": "20260312",
+    "last_output_type": "胸(Chest)",
+    "next_unplanned_type": "肩(Shoulder)",
+    "next_unplanned_date": "20260313",
+    "note": "Plans for 20260311(腿) and 20260312(胸) in OUTPUT; 本次生成 20260311 微调 + 20260312 完整计划"
+  },
+
+  "strength_pr": {
+    "胸(Chest)": {
+      "max_weight_kg": null,
+      "note": "No chest data recorded yet"
+    },
+    "肩(Shoulder)": {
+      "max_weight_kg": 25.9,
+      "best_date": "20260305",
+      "details": "9 sets × 8 reps × 25.9kg (machine)"
+    },
+    "背(Back)": {
+      "max_weight_kg": 60,
+      "best_date": "20260304",
+      "details": "Sets 3-7: ~6 reps × 60kg"
+    },
+    "腿(Legs)": {
+      "max_weight_kg": 60,
+      "best_date": "20260306",
+      "details": "5 sets × 10 reps × 60kg"
+    }
+  },
+
+  "biometric_14day_avg": {
+    "period": "20260304-20260310",
+    "days_counted": 7,
+    "hrv_avg_ms": 79,
+    "hrv_range_personal_ms": "71-87",
+    "resting_hr_avg_bpm": 60,
+    "daily_avg_hr_avg_bpm": 86,
+    "recovery_avg_pct": 96,
+    "stress_avg": 46,
+    "sleep_duration_avg_min": 462,
+    "weight_latest_kg": 118.3,
+    "weight_latest_date": "20260309"
+  },
+
+  "processed_dates": {
+    "train_data": ["20260304","20260305","20260306","20260307","20260308","20260309","20260310"],
+    "life_data": ["20260304","20260305","20260306","20260307","20260308","20260309","20260310"]
+  }
+}

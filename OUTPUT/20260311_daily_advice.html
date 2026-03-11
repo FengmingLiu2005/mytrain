@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年3月11日 当日训练微调建议</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, #1e3a5f, #2d6a4f);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      border: 1px solid #2d4a3e;
+    }
+    .header h1 { font-size: 22px; font-weight: 700; color: #7dd3fc; }
+    .header .date { font-size: 14px; color: #94a3b8; margin-top: 4px; }
+    .card {
+      background: #1a1f2e;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      border: 1px solid #2a3040;
+    }
+    .card h2 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #7dd3fc;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .metric {
+      background: #0f1422;
+      border-radius: 10px;
+      padding: 14px 12px;
+      text-align: center;
+      border: 1px solid #2a3040;
+    }
+    .metric .label { font-size: 11px; color: #64748b; margin-bottom: 6px; }
+    .metric .value { font-size: 22px; font-weight: 700; }
+    .metric .unit { font-size: 11px; color: #64748b; margin-top: 2px; }
+    .good { color: #4ade80; }
+    .normal { color: #7dd3fc; }
+    .warn { color: #fbbf24; }
+    .suggestion-list { list-style: none; }
+    .suggestion-list li {
+      padding: 10px 12px;
+      background: #0f1422;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      border-left: 3px solid #3b82f6;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+    .suggestion-list li.highlight { border-left-color: #4ade80; }
+    .suggestion-list li.warn { border-left-color: #fbbf24; color: #cbd5e1; }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-green { background: #14532d; color: #4ade80; }
+    .badge-blue { background: #1e3a5f; color: #7dd3fc; }
+    .schedule-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #1e2535;
+    }
+    .schedule-row:last-child { border-bottom: none; }
+    .schedule-time {
+      min-width: 70px;
+      font-size: 13px;
+      color: #64748b;
+      font-weight: 500;
+      padding-top: 1px;
+    }
+    .schedule-content {
+      flex: 1;
+      font-size: 14px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .footer-note {
+      font-size: 12px;
+      color: #475569;
+      text-align: center;
+      margin-top: 24px;
+      padding: 12px;
+      background: #1a1f2e;
+      border-radius: 8px;
+    }
+    .sleep-detail {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .sleep-seg {
+      background: #0f1422;
+      border-radius: 8px;
+      padding: 10px 8px;
+      text-align: center;
+      border: 1px solid #2a3040;
+    }
+    .sleep-seg .seg-label { font-size: 10px; color: #64748b; margin-bottom: 4px; }
+    .sleep-seg .seg-val { font-size: 15px; font-weight: 700; }
+    .sleep-seg .seg-time { font-size: 10px; color: #64748b; margin-top: 2px; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🦵 2026年3月11日（周三）当日训练微调建议</h1>
+    <div class="date">基于昨晚（3月10日）睡眠与HRV数据 ／ 腿部训练日</div>
+  </div>
+
+  <!-- 生物指标状态 -->
+  <div class="card">
+    <h2>📊 今日身体状态（基于3/10夜间数据）</h2>
+    <div class="metrics-grid">
+      <div class="metric">
+        <div class="label">HRV</div>
+        <div class="value good">82</div>
+        <div class="unit">ms（正常范围 70–88）</div>
+      </div>
+      <div class="metric">
+        <div class="label">体力恢复</div>
+        <div class="value good">99%</div>
+        <div class="unit">体力充沛</div>
+      </div>
+      <div class="metric">
+        <div class="label">静息心率</div>
+        <div class="value good">58</div>
+        <div class="unit">bpm（均值 60，偏低=良好）</div>
+      </div>
+    </div>
+
+    <!-- 睡眠详情 -->
+    <div style="margin-bottom:12px;">
+      <div style="font-size:13px; color:#94a3b8; margin-bottom:8px;">昨晚睡眠（23:13 起床上厕所后继续入睡→ 09:03 起床，合计 8h28min）</div>
+      <div class="sleep-detail">
+        <div class="sleep-seg">
+          <div class="seg-label">深睡</div>
+          <div class="seg-val warn">15%</div>
+          <div class="seg-time">1h 6min</div>
+        </div>
+        <div class="sleep-seg">
+          <div class="seg-label">快速眼动</div>
+          <div class="seg-val good">29%</div>
+          <div class="seg-time">2h 10min</div>
+        </div>
+        <div class="sleep-seg">
+          <div class="seg-label">浅睡</div>
+          <div class="seg-val normal">50%</div>
+          <div class="seg-time">3h 52min</div>
+        </div>
+        <div class="sleep-seg">
+          <div class="seg-label">清醒</div>
+          <div class="seg-val normal">6%</div>
+          <div class="seg-time">27min</div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="suggestion-list">
+      <li class="highlight">✅ 恢复状态极佳（99%）：HRV 82ms 处于个人正常范围，静息心率 58bpm 低于个人均值，压力值 43（低于均值46）。身心综合状态优秀，可按原计划全力进行今日腿部训练。</li>
+      <li>💤 昨晚深睡比例偏低（15%），但这是由起夜如厕导致睡眠被打断，而非真正的睡眠质量差。总睡眠时长充足（508min），REM 比例良好（29%），对肌肉修复影响有限。</li>
+      <li>🏋️ 昨日（3/10）背部训练量非常高（14组 / 5616kg），但腿部与背部无肌群重叠，不影响今日腿部表现。</li>
+    </ul>
+  </div>
+
+  <!-- 微调建议 -->
+  <div class="card">
+    <h2>🎯 微调建议：维持原计划，全力执行</h2>
+    <ul class="suggestion-list">
+      <li class="highlight">✅ <strong>无需调整：</strong>各项恢复指标均处于优秀水平，原定腿部训练计划（有氧 + 腿举/深蹲 5组 + 罗马尼亚硬拉 4组 + 臀推 3组 + 腿弯举 3组）可全力执行，无需降低组数或重量。</li>
+      <li>🏃 <strong>有氧：</strong>维持原计划 25–30 分钟，目标心率 150–165 bpm。如昨日的高训练负荷（80）带来轻微疲劳感，可将有氧压缩至 25 分钟。</li>
+      <li>💪 <strong>力量热身组：</strong>腿举热身从轻重量开始（第1组约30–40kg × 15次），用前2组感受今日腿部状态。若股四头肌激活顺畅，第3组起按原计划推进至 60–70kg。</li>
+      <li>🌡️ <strong>训练后：</strong>腿部拉伸 + 泡沫轴滚压（股四头肌、腘绳肌各 60 秒），为明日（3/12）胸部训练日保持良好状态。</li>
+    </ul>
+
+    <div style="margin-top:16px;">
+      <div class="schedule-row">
+        <div class="schedule-time">热身</div>
+        <div class="schedule-content">5min 低强度有氧 + 腿部动态拉伸（深蹲摆腿、弓步走等）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">有氧</div>
+        <div class="schedule-content">椭圆机 / 跑步机 25–30 分钟，目标 150–165 bpm，预计 ~450–550 kcal</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">力量</div>
+        <div class="schedule-content">腿部训练按原计划执行（详见 20260311.html）；热身组从轻重量起步，后续逐步加到 60–70kg</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">放松</div>
+        <div class="schedule-content">股四头肌 + 腘绳肌 + 臀肌拉伸各 30 秒 × 2；泡沫轴大腿前后各 60 秒</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 补充提醒 -->
+  <div class="card">
+    <h2>☕ 今日提醒</h2>
+    <ul class="suggestion-list">
+      <li>早晨冰咖啡照常。训练前 1–1.5 小时摄入适量碳水，保证腿部大肌群的能量供应（燕麦粥或苹果等）。</li>
+      <li>训练后蛋白粉 + 牛奶及时补充，促进腿部肌肉（股四头肌、腘绳肌、臀肌）的修复与生长。</li>
+      <li class="warn">⚠️ 明日（3/12）为胸部（Chest）训练日，今晚目标 23:30 前入睡，保证充足深睡，为全新循环首日提供最佳恢复基础。</li>
+    </ul>
+  </div>
+
+  <div class="footer-note">
+    📅 明日（3月12日）胸部训练 &amp; 饮食计划 → <strong>20260312_full_plan.html</strong><br>
+    Data source: LIFE DATA 20260310 ／ Generated 20260311
+  </div>
+
+</div>
+</body>
+</html>

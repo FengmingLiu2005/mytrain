@@ -1,0 +1,319 @@
+{
+  "window": "14-day rolling window",
+  "archive_rule": "When earliest record is 28+ days old, write oldest 14 days to a NEW archive file (YYYYMMDD-YYYYMMDD.json). Never read archive files.",
+
+  "training_data": {
+    "20260304": {
+      "day": "Wednesday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 25,
+        "avg_hr_bpm": 146,
+        "max_hr_bpm": 158,
+        "kcal": 406,
+        "load": 35,
+        "aerobic_effect": 2.0
+      },
+      "strength": {
+        "type": "背部(Back)",
+        "sets": 7,
+        "total_reps": 48,
+        "total_volume_kg": 2340,
+        "duration_min": 18,
+        "details": "Sets 1-2: 9×30kg; Sets 3-7: ~6×60kg"
+      }
+    },
+    "20260305": {
+      "day": "Thursday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 30,
+        "avg_hr_bpm": 165,
+        "max_hr_bpm": 174,
+        "kcal": 584,
+        "load": 78,
+        "aerobic_effect": 2.5
+      },
+      "strength": {
+        "type": "肩颈/肩(Shoulder)",
+        "sets": 9,
+        "total_reps": 68,
+        "total_volume_kg": 1700,
+        "duration_min": 20,
+        "details": "All sets: 8×25.9kg (machine)"
+      }
+    },
+    "20260306": {
+      "day": "Friday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 25,
+        "avg_hr_bpm": 154,
+        "max_hr_bpm": 167,
+        "kcal": 438,
+        "load": 47,
+        "aerobic_effect": 2.2,
+        "feeling": "轻松"
+      },
+      "strength": {
+        "type": "臀腿(Legs)",
+        "sets": 5,
+        "total_reps": 50,
+        "total_volume_kg": 3000,
+        "duration_min": 28,
+        "details": "All sets: 10×60kg"
+      }
+    },
+    "20260307": {
+      "day": "Saturday",
+      "activity": {
+        "type": "徒步/Hiking (Beijing)",
+        "duration_min": 150,
+        "distance_km": 3.1,
+        "avg_speed_kmh": 1.2,
+        "elevation_gain_m": 433,
+        "kcal": 2097,
+        "avg_hr_bpm": 135,
+        "aerobic_effect": 3.4,
+        "note": "Outdoor hiking in Beijing - travel/away from Sapporo"
+      }
+    },
+    "20260308": {
+      "day": "Sunday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 32,
+        "avg_hr_bpm": 157,
+        "max_hr_bpm": 166,
+        "kcal": 554,
+        "load": 62,
+        "aerobic_effect": 2.4
+      },
+      "strength": {
+        "type": "背部(Back)",
+        "sets": 6,
+        "total_reps": 50,
+        "total_volume_kg": 1760,
+        "duration_min": 18,
+        "details": "Sets 1-3: 8×30kg; Sets 4-6: 8-10×40kg"
+      },
+      "other": {
+        "type": "网球(Tennis)",
+        "duration_min": 62,
+        "avg_hr_bpm": 121,
+        "kcal": 680,
+        "aerobic_effect": 2.0
+      }
+    },
+    "20260309": {
+      "day": "Monday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 32,
+        "avg_hr_bpm": 158,
+        "max_hr_bpm": 169,
+        "kcal": 553,
+        "load": 64,
+        "aerobic_effect": 2.4
+      },
+      "strength": {
+        "type": "肩颈/肩(Shoulder)",
+        "sets": 8,
+        "total_reps": 74,
+        "total_volume_kg": 1520,
+        "duration_min": 21,
+        "details": "All sets: varying reps×20kg (lightweight)",
+        "feeling": "适中"
+      }
+    },
+    "20260310": {
+      "day": "Tuesday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 34,
+        "avg_hr_bpm": 154,
+        "max_hr_bpm": 168,
+        "kcal": 565,
+        "load": 62,
+        "aerobic_effect": 2.4
+      },
+      "strength": {
+        "type": "背部(Back)",
+        "sets": 14,
+        "total_reps": 134,
+        "total_volume_kg": 5616,
+        "duration_min": 52,
+        "details": "引体向上机 5组(8×40,8×50,8×55×3); 划船 5组(10×60×4, 6×36); 跪姿哑铃划船 4组×12×20kg(单侧)"
+      }
+    }
+  },
+
+  "life_data": {
+    "20260304": {
+      "sleep": {
+        "quality": "欠佳",
+        "sleep_time": "23:15",
+        "wake_time": "08:44",
+        "actual_duration_min": 511,
+        "total_in_bed_min": 569,
+        "deep_pct": 17,
+        "rem_pct": 20,
+        "light_pct": 53,
+        "awake_pct": 10,
+        "sleep_hr_range": "51-89",
+        "sleep_hr_avg_bpm": 61
+      },
+      "hrv_ms": 84,
+      "hrv_eval": null,
+      "hrv_range_ms": null,
+      "resting_hr_bpm": null,
+      "daily_avg_hr_bpm": 90,
+      "recovery_pct": 100,
+      "stress_avg": 53,
+      "stress_range": "14-88"
+    },
+    "20260305": {
+      "sleep": {
+        "quality": "优秀",
+        "sleep_time": "23:09",
+        "wake_time": "07:50",
+        "actual_duration_min": 511,
+        "total_in_bed_min": 521,
+        "deep_pct": 21,
+        "rem_pct": 22,
+        "light_pct": 55,
+        "awake_pct": 2,
+        "sleep_hr_range": "47-84",
+        "sleep_hr_avg_bpm": 62
+      },
+      "hrv_ms": 71,
+      "hrv_eval": null,
+      "hrv_range_ms": null,
+      "resting_hr_bpm": 59,
+      "daily_avg_hr_bpm": 82,
+      "recovery_pct": 94,
+      "stress_avg": 42,
+      "stress_range": "10-93"
+    },
+    "20260306": {
+      "sleep": {
+        "quality": "良好",
+        "sleep_time": "00:50(Mar7)",
+        "wake_time": "08:47",
+        "actual_duration_min": 450,
+        "total_in_bed_min": 477,
+        "deep_pct": 20,
+        "rem_pct": 20,
+        "light_pct": 54,
+        "awake_pct": 6,
+        "awake_min": 27,
+        "sleep_hr_range": "49-83",
+        "sleep_hr_avg_bpm": 61,
+        "note": "清醒时长偏多"
+      },
+      "hrv_ms": 94,
+      "hrv_eval": null,
+      "hrv_range_ms": null,
+      "resting_hr_bpm": 61,
+      "daily_avg_hr_bpm": 82,
+      "recovery_pct": 97,
+      "stress_avg": 43,
+      "stress_range": "10-91"
+    },
+    "20260307": {
+      "sleep": {
+        "quality": "一般",
+        "sleep_time": "23:50",
+        "wake_time": "08:29",
+        "actual_duration_min": 474,
+        "total_in_bed_min": 519,
+        "deep_pct": 14,
+        "rem_pct": 18,
+        "light_pct": 59,
+        "awake_pct": 9,
+        "awake_min": 45,
+        "sleep_hr_range": "48-108",
+        "sleep_hr_avg_bpm": 65,
+        "issues": ["deep sleep too little", "too much awake time"]
+      },
+      "hrv_ms": 75,
+      "hrv_eval": null,
+      "hrv_range_ms": null,
+      "resting_hr_bpm": 60,
+      "daily_avg_hr_bpm": 88,
+      "recovery_pct": 89,
+      "stress_avg": 48,
+      "stress_range": "5-90"
+    },
+    "20260308": {
+      "sleep": {
+        "quality": null,
+        "sleep_time": "23:49",
+        "wake_time": "04:34",
+        "actual_duration_min": 285,
+        "note": "Very short sleep (~4h45min). No screenshot uploaded."
+      },
+      "hrv_ms": 68,
+      "hrv_eval": "偏低",
+      "hrv_range_ms": "69-87",
+      "resting_hr_bpm": 61,
+      "daily_avg_hr_bpm": 90,
+      "recovery_pct": 94,
+      "stress_avg": 50,
+      "stress_range": "5-91"
+    },
+    "20260309": {
+      "sleep": {
+        "quality": "良好",
+        "sleep_time": "23:46",
+        "wake_time": "08:33",
+        "actual_duration_min": 496,
+        "total_in_bed_min": 527,
+        "deep_pct": 25,
+        "rem_pct": 18,
+        "light_pct": 51,
+        "awake_pct": 6,
+        "awake_min": 31,
+        "sleep_hr_range": "47-83",
+        "sleep_hr_avg_bpm": 63,
+        "note": "清醒时长偏多 but overall good quality."
+      },
+      "hrv_ms": 82,
+      "hrv_eval": "正常",
+      "hrv_range_ms": "70-88",
+      "resting_hr_bpm": 61,
+      "daily_avg_hr_bpm": 86,
+      "recovery_pct": 96,
+      "stress_avg": 46,
+      "stress_range": "9-92",
+      "weight_kg": 118.3,
+      "weekly_training_load": 73
+    },
+    "20260310": {
+      "sleep": {
+        "quality": "一般",
+        "sleep_time": "23:13",
+        "wake_time": "09:03",
+        "actual_duration_min": 508,
+        "total_in_bed_min": 508,
+        "deep_pct": 15,
+        "rem_pct": 29,
+        "light_pct": 50,
+        "awake_pct": 6,
+        "awake_min": 27,
+        "sleep_hr_range": "54-80",
+        "sleep_hr_avg_bpm": 63,
+        "note": "起夜导致手表分为小睡(23:13-00:06, 53min)+主睡眠(01:28-09:03, 7h35min)，均为夜间睡眠，合并总计508min。深睡偏少(15%)。"
+      },
+      "hrv_ms": 80,
+      "hrv_eval": "正常",
+      "hrv_range_ms": "71-87",
+      "resting_hr_bpm": 58,
+      "daily_avg_hr_bpm": 84,
+      "recovery_pct": 99,
+      "stress_avg": 43,
+      "stress_range": "4-91",
+      "weekly_training_load": 80
+    }
+  }
+}
