@@ -145,6 +145,29 @@
         "duration_min": 52,
         "details": "引体向上机 5组(8×40,8×50,8×55×3); 划船 5组(10×60×4, 6×36); 跪姿哑铃划船 4组×12×20kg(单侧)"
       }
+    },
+    "20260311": {
+      "day": "Wednesday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 33,
+        "avg_hr_bpm": 158,
+        "max_hr_bpm": 166,
+        "kcal": 578,
+        "load": 67,
+        "aerobic_effect": 2.5,
+        "feeling": "适中"
+      },
+      "strength": {
+        "type": "臀腿(Legs)",
+        "sets": 15,
+        "total_reps": 90,
+        "total_volume_kg": 4350,
+        "duration_min": 40,
+        "avg_hr_bpm": 122,
+        "kcal": 348,
+        "details": "S1-2: 10×40kg(热身); S3-7: 5×70kg(主组,重量新PR); S8-10: 5×50kg(降重组); S11-15: 6×35kg(收尾)"
+      }
     }
   },
 
@@ -314,6 +337,44 @@
       "stress_avg": 43,
       "stress_range": "4-91",
       "weekly_training_load": 80
+    },
+    "20260311": {
+      "sleep": {
+        "quality": "欠佳(手表记录异常，实际时长正常)",
+        "wake_time": "08:29",
+        "actual_duration_min_recorded": 327,
+        "main_sleep": {
+          "start": "04:34",
+          "end": "08:29",
+          "window_min": 235,
+          "actual_sleep_min": 214,
+          "deep_pct": 12,
+          "deep_min": 29,
+          "rem_pct": 14,
+          "rem_min": 32,
+          "light_pct": 65,
+          "awake_pct": 9,
+          "awake_min": 21,
+          "hr_range": "49-84",
+          "hr_avg_bpm": 63
+        },
+        "nap_night_seg1": {
+          "start": "01:41",
+          "end": "03:34",
+          "duration_min": 113,
+          "note": "实为夜间睡眠第一段（起夜后），非白天小睡"
+        },
+        "note": "表没带好，实际入睡时间早于记录。DATA_NOTES确认实际睡眠时长正常，两段均为夜间睡眠。"
+      },
+      "hrv_ms": 92,
+      "hrv_eval": "偏高",
+      "hrv_range_ms": "72-90",
+      "resting_hr_bpm": 63,
+      "daily_avg_hr_bpm": 86,
+      "recovery_pct": 99,
+      "stress_avg": 46,
+      "stress_range": "10-91",
+      "training_load": 89
     }
   }
 }

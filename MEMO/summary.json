@@ -1,12 +1,12 @@
 {
-  "last_updated": "20260311",
+  "last_updated": "20260312",
 
   "profile": {
     "age": 21,
     "height_cm": 177,
-    "weight_kg": 118.3,
-    "weight_date": "20260309",
-    "bmr_kcal": 2189,
+    "weight_kg": 117.2,
+    "weight_date": "20260312",
+    "bmr_kcal": 2178,
     "allergies": ["banana", "eggplant", "spinach"],
     "location": "Sapporo, Hokkaido",
     "morning_habit": "iced coffee (black)"
@@ -36,19 +36,19 @@
   },
 
   "training_cycle_state": {
-    "last_strength_date": "20260310",
-    "last_strength_type": "背(Back)",
-    "last_output_date": "20260312",
-    "last_output_type": "胸(Chest)",
-    "next_unplanned_type": "肩(Shoulder)",
-    "next_unplanned_date": "20260313",
-    "note": "Plans for 20260311(腿) and 20260312(胸) in OUTPUT; 本次生成 20260311 微调 + 20260312 完整计划"
+    "last_strength_date": "20260311",
+    "last_strength_type": "腿(Legs)",
+    "last_output_date": "20260313",
+    "last_output_type": "肩(Shoulder)",
+    "next_unplanned_type": "背(Back)",
+    "next_unplanned_date": "20260314",
+    "note": "20260312微调建议(胸日) + 20260313完整计划(肩日)已输出"
   },
 
   "strength_pr": {
     "胸(Chest)": {
       "max_weight_kg": null,
-      "note": "No chest data recorded yet"
+      "note": "No chest data recorded yet; 20260312 is first chest session"
     },
     "肩(Shoulder)": {
       "max_weight_kg": 25.9,
@@ -61,28 +61,29 @@
       "details": "Sets 3-7: ~6 reps × 60kg"
     },
     "腿(Legs)": {
-      "max_weight_kg": 60,
-      "best_date": "20260306",
-      "details": "5 sets × 10 reps × 60kg"
+      "max_weight_kg": 70,
+      "best_date": "20260311",
+      "details": "Sets 3-7: 5 reps × 70kg (5 sets); prev PR was 60kg×10reps on 20260306"
     }
   },
 
   "biometric_14day_avg": {
-    "period": "20260304-20260310",
-    "days_counted": 7,
-    "hrv_avg_ms": 79,
-    "hrv_range_personal_ms": "71-87",
+    "period": "20260304-20260311",
+    "days_counted": 8,
+    "hrv_avg_ms": 81,
+    "hrv_range_personal_ms": "68-94",
     "resting_hr_avg_bpm": 60,
     "daily_avg_hr_avg_bpm": 86,
     "recovery_avg_pct": 96,
     "stress_avg": 46,
-    "sleep_duration_avg_min": 462,
-    "weight_latest_kg": 118.3,
-    "weight_latest_date": "20260309"
+    "sleep_duration_avg_min": 445,
+    "sleep_duration_note": "20260311 sleep only partially captured by watch (327min recorded); actual likely longer per DATA_NOTES",
+    "weight_latest_kg": 117.2,
+    "weight_latest_date": "20260312"
   },
 
   "processed_dates": {
-    "train_data": ["20260304","20260305","20260306","20260307","20260308","20260309","20260310"],
-    "life_data": ["20260304","20260305","20260306","20260307","20260308","20260309","20260310"]
+    "train_data": ["20260304","20260305","20260306","20260307","20260308","20260309","20260310","20260311"],
+    "life_data": ["20260304","20260305","20260306","20260307","20260308","20260309","20260310","20260311"]
   }
 }
