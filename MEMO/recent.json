@@ -168,6 +168,28 @@
         "kcal": 348,
         "details": "S1-2: 10×40kg(热身); S3-7: 5×70kg(主组,重量新PR); S8-10: 5×50kg(降重组); S11-15: 6×35kg(收尾)"
       }
+    },
+    "20260312": {
+      "day": "Thursday",
+      "cardio": {
+        "type": "室内有氧",
+        "duration_min": 38,
+        "avg_hr_bpm": 149,
+        "max_hr_bpm": 160,
+        "kcal": 595,
+        "load": 57,
+        "aerobic_effect": 2.3
+      },
+      "strength": {
+        "type": "胸部(Chest)",
+        "sets": 11,
+        "total_reps": 104,
+        "total_volume_kg": 3380,
+        "duration_min": 30,
+        "avg_hr_bpm": 118,
+        "kcal": 150,
+        "details": "S1-S8: 自由卧推(bench press) — S1:10×20kg, S2:12×30kg, S3:8×40kg, S4:8×50kg, S5:6×60kg(PR), S6:10×40kg, S7:10×40kg, S8:10×40kg; S9-S11: 飞鸟(fly)"
+      }
     }
   },
 
@@ -375,6 +397,47 @@
       "stress_avg": 46,
       "stress_range": "10-91",
       "training_load": 89
+    },
+    "20260312": {
+      "sleep": {
+        "quality": "欠佳",
+        "sleep_time": "23:06(Mar12)",
+        "wake_time": "06:24(Mar13)",
+        "actual_duration_min_recorded": 312,
+        "segment_nap_1st": {
+          "start": "23:06",
+          "end": "00:06",
+          "duration_min": 60,
+          "note": "夜间第一段睡眠，被手表判定为小睡（<3h）"
+        },
+        "main_sleep": {
+          "start": "01:39",
+          "end": "06:24",
+          "window_min": 285,
+          "actual_sleep_min": 252,
+          "deep_pct": 16,
+          "deep_min": 45,
+          "rem_pct": 18,
+          "rem_min": 51,
+          "light_pct": 54,
+          "light_min": 156,
+          "awake_pct": 12,
+          "awake_min": 33,
+          "hr_range": "46-81",
+          "hr_avg_bpm": 66
+        },
+        "note": "起夜上厕所导致分段，两段均为夜间睡眠。记录清醒间隔(00:06-01:39=93min)实际比记录短。总记录5h12min。"
+      },
+      "hrv_ms": 85,
+      "hrv_eval": "正常",
+      "hrv_range_ms": "73-89",
+      "resting_hr_bpm": 62,
+      "daily_avg_hr_bpm": 88,
+      "recovery_pct": 100,
+      "stress_avg": 50,
+      "stress_range": "5-89",
+      "training_load": 70,
+      "weight_kg": 117.2
     }
   }
 }

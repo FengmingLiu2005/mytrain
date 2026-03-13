@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年3月13日 当日训练建议</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, #1e3a5f, #2d6a4f);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      border: 1px solid #2d4a3e;
+    }
+    .header h1 { font-size: 22px; font-weight: 700; color: #7dd3fc; }
+    .header .date { font-size: 14px; color: #94a3b8; margin-top: 4px; }
+    .card {
+      background: #1a1f2e;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      border: 1px solid #2a3040;
+    }
+    .card h2 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #7dd3fc;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .metric {
+      background: #0f1422;
+      border-radius: 10px;
+      padding: 14px 12px;
+      text-align: center;
+      border: 1px solid #2a3040;
+    }
+    .metric .label { font-size: 11px; color: #64748b; margin-bottom: 6px; }
+    .metric .value { font-size: 22px; font-weight: 700; }
+    .metric .unit { font-size: 11px; color: #64748b; margin-top: 2px; }
+    .good { color: #4ade80; }
+    .normal { color: #7dd3fc; }
+    .warn { color: #fbbf24; }
+    .suggestion-list { list-style: none; }
+    .suggestion-list li {
+      padding: 10px 12px;
+      background: #0f1422;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      border-left: 3px solid #3b82f6;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+    .suggestion-list li.highlight { border-left-color: #4ade80; }
+    .suggestion-list li.warn { border-left-color: #fbbf24; color: #cbd5e1; }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-green { background: #14532d; color: #4ade80; }
+    .badge-blue { background: #1e3a5f; color: #7dd3fc; }
+    .badge-yellow { background: #451a03; color: #fbbf24; }
+    .schedule-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #1e2535;
+    }
+    .schedule-row:last-child { border-bottom: none; }
+    .schedule-time {
+      min-width: 70px;
+      font-size: 13px;
+      color: #64748b;
+      font-weight: 500;
+      padding-top: 1px;
+    }
+    .schedule-content {
+      flex: 1;
+      font-size: 14px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .yesterday-summary {
+      background: #0f1422;
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 14px;
+      border: 1px solid #1e2535;
+    }
+    .yesterday-summary .title {
+      font-size: 12px;
+      color: #64748b;
+      margin-bottom: 8px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .yesterday-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      padding: 4px 0;
+      border-bottom: 1px solid #1a2030;
+      color: #94a3b8;
+    }
+    .yesterday-row:last-child { border-bottom: none; }
+    .yesterday-row .val { color: #e2e8f0; font-weight: 600; }
+    .footer-note {
+      font-size: 12px;
+      color: #475569;
+      text-align: center;
+      margin-top: 24px;
+      padding: 12px;
+      background: #1a1f2e;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🏋️ 2026年3月13日（周五）当日训练建议</h1>
+    <div class="date">基于昨晚（3月12日）睡眠与HRV数据的微调 ／ 今日：肩部训练日</div>
+  </div>
+
+  <!-- 昨日训练回顾 -->
+  <div class="card">
+    <h2>📅 昨日（3/12）训练回顾</h2>
+    <div class="yesterday-summary">
+      <div class="title">胸部训练日 — 首次胸部系统训练</div>
+      <div class="yesterday-row"><span>有氧（室内）</span><span class="val">38min · 149bpm avg · 595 kcal</span></div>
+      <div class="yesterday-row"><span>力量（胸部）</span><span class="val">11组 · 104次 · 3380 kg · 150 kcal</span></div>
+      <div class="yesterday-row"><span>胸部PR</span><span class="val">自由卧推 6×60kg ✨</span></div>
+      <div class="yesterday-row"><span>训练负荷</span><span class="val">70</span></div>
+    </div>
+  </div>
+
+  <!-- 今日身体状态 -->
+  <div class="card">
+    <h2>📊 今日身体状态</h2>
+    <div class="metrics-grid">
+      <div class="metric">
+        <div class="label">HRV</div>
+        <div class="value good">85</div>
+        <div class="unit">ms（正常范围 73-89）</div>
+      </div>
+      <div class="metric">
+        <div class="label">体力恢复</div>
+        <div class="value good">100%</div>
+        <div class="unit">体力充沛</div>
+      </div>
+      <div class="metric">
+        <div class="label">静息心率</div>
+        <div class="value normal">62</div>
+        <div class="unit">bpm（正常）</div>
+      </div>
+    </div>
+    <div class="metrics-grid" style="margin-bottom:14px;">
+      <div class="metric">
+        <div class="label">睡眠时长</div>
+        <div class="value warn">5h12m</div>
+        <div class="unit">记录值（偏少）</div>
+      </div>
+      <div class="metric">
+        <div class="label">睡眠质量</div>
+        <div class="value warn">欠佳</div>
+        <div class="unit">起夜分段</div>
+      </div>
+      <div class="metric">
+        <div class="label">昨日压力</div>
+        <div class="value normal">50</div>
+        <div class="unit">14日均值 47</div>
+      </div>
+    </div>
+    <ul class="suggestion-list">
+      <li class="highlight">✅ <strong>HRV 85ms</strong>（正常范围 73-89ms，且高于14日均值81ms），体力恢复 <strong>100%</strong> —— 生理层面状态优秀，完全具备高强度训练条件。</li>
+      <li class="warn">⚠️ 昨晚睡眠因起夜被分为两段（23:06-00:06 + 01:39-06:24），手表记录总睡眠5h12min，质量评估"欠佳"。实际清醒间隔比记录短，但整体睡眠时长偏少。白天可能出现轻微疲劳感或注意力下降，注意补充水分与训练前碳水。</li>
+      <li>💤 尽管睡眠评级欠佳，HRV与体力数据显示身体已完全恢复。今日训练<strong>无需降低强度</strong>，按原计划执行肩部训练即可。</li>
+    </ul>
+  </div>
+
+  <!-- 今日建议：肩部训练日 -->
+  <div class="card">
+    <h2>💪 今日建议：肩部训练日（循环第2步）</h2>
+    <ul class="suggestion-list">
+      <li class="highlight">按照训练循环（<strong>胸→肩→背→腿</strong>），昨日（3/12）完成<strong>胸部</strong>首次训练（卧推PR 60kg），今日应进行<strong>肩部（Shoulder）</strong>训练。</li>
+      <li>🏃 建议先完成 <strong>30-38分钟有氧</strong>（目标平均心率 150-165 bpm），节奏参考昨日（38min/149bpm/595kcal）。</li>
+      <li>💪 肩部力量：参考3/5 PR（9组×8次×25.9kg机器）和3/9（8组×20kg 轻重量恢复组）。今日体力充沛，建议挑战25.9kg机器组数或尝试突破重量到27-28kg。</li>
+      <li class="warn">⚠️ 睡眠偏短，热身阶段适当延长至5-8分钟，充分激活肩袖肌群（肩绕环、侧举热身）后再开始主训练，降低受伤风险。</li>
+      <li>🌡️ 训练后重点拉伸三角肌前束/中束/后束，为明日（3/14）背部训练保持良好状态。</li>
+    </ul>
+
+    <div style="margin-top:16px;">
+      <div class="schedule-row">
+        <div class="schedule-time">热身</div>
+        <div class="schedule-content">5-8分钟低强度有氧 + 肩绕环（顺/逆各15次）、弹力带外旋激活（各15次）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">有氧</div>
+        <div class="schedule-content">室内有氧机 30-38分钟，目标心率 150-165 bpm，预计消耗 ~480-600 kcal</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">力量</div>
+        <div class="schedule-content">
+          肩部训练（参考 3/5 PR 组）：<br>
+          ・坐姿推肩机（主）：8-9组 × 8次 × 25.9-27kg<br>
+          ・哑铃侧平举：3组 × 12次<br>
+          ・面拉/绳索后束：3组 × 15次
+        </div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">放松</div>
+        <div class="schedule-content">三角肌拉伸（跨胸拉伸、门框后束拉伸）各 30秒×2，泡沫轴斜方肌 60秒</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 今日注意事项 -->
+  <div class="card">
+    <h2>☕ 当日注意事项</h2>
+    <ul class="suggestion-list">
+      <li>早晨冰咖啡照常，有助于提升专注度与训练动力——睡眠偏短的日子咖啡因尤其有帮助。</li>
+      <li>训练前1-2小时务必摄入适量碳水（燕麦、苹果等），避免因睡眠不足导致的能量低谷影响训练表现。</li>
+      <li>全天饮水目标 <strong>2.5-3L</strong>，睡眠不足时身体更容易脱水，导致疲劳感加剧。</li>
+      <li>训练后30分钟内补充蛋白粉+牛奶，促进肩部肌肉修复。</li>
+      <li class="warn">⚠️ 今晚目标 <strong>23:00前入睡</strong>，明日（3/14）为背部大肌群训练日，需要充足的睡眠保障表现与安全性。</li>
+    </ul>
+  </div>
+
+  <div class="footer-note">
+    📅 明日（3月14日）背部训练 &amp; 完整饮食计划请查阅 → <strong>20260314.html</strong>
+  </div>
+
+</div>
+</body>
+</html>

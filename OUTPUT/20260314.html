@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年3月14日 训练 & 饮食计划</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, #1e1b4b, #312e81);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      border: 1px solid #3730a3;
+    }
+    .header h1 { font-size: 24px; font-weight: 700; color: #a5b4fc; }
+    .header .subtitle { font-size: 14px; color: #94a3b8; margin-top: 6px; }
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin: 24px 0 12px 0;
+      padding-left: 12px;
+      border-left: 4px solid #6366f1;
+    }
+    .card {
+      background: #1a1f2e;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 14px;
+      border: 1px solid #2a3040;
+    }
+    .card h2 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #a5b4fc;
+      margin-bottom: 14px;
+    }
+    .exercise-block {
+      background: #0f1422;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 12px;
+      border: 1px solid #1e2535;
+    }
+    .exercise-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #c4b5fd;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .exercise-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .exercise-table th {
+      text-align: left;
+      color: #64748b;
+      font-weight: 500;
+      padding: 6px 8px;
+      border-bottom: 1px solid #1e2535;
+    }
+    .exercise-table td {
+      padding: 8px;
+      color: #cbd5e1;
+      border-bottom: 1px solid #1a2030;
+    }
+    .exercise-table tr:last-child td { border-bottom: none; }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .tag-warm { background: #422006; color: #fb923c; }
+    .tag-main { background: #14532d; color: #4ade80; }
+    .tag-cool { background: #1e3a5f; color: #7dd3fc; }
+    .tag-supp { background: #2d1b69; color: #c4b5fd; }
+    .meal-card {
+      background: #0f1422;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 12px;
+      border-left: 3px solid #6366f1;
+    }
+    .meal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .meal-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #a5b4fc;
+    }
+    .meal-time {
+      font-size: 12px;
+      color: #64748b;
+      background: #1a1f2e;
+      padding: 3px 10px;
+      border-radius: 12px;
+    }
+    .meal-kcal {
+      font-size: 13px;
+      color: #4ade80;
+      font-weight: 600;
+    }
+    .food-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .food-table th {
+      text-align: left;
+      color: #64748b;
+      font-weight: 500;
+      padding: 5px 8px;
+      border-bottom: 1px solid #1e2535;
+    }
+    .food-table td {
+      padding: 7px 8px;
+      color: #cbd5e1;
+      border-bottom: 1px solid #151c2a;
+    }
+    .food-table tr:last-child td { border-bottom: none; }
+    .food-table .subtotal td {
+      border-top: 1px solid #2a3040;
+      border-bottom: none;
+      color: #94a3b8;
+      font-weight: 600;
+      padding-top: 10px;
+    }
+    .meal-note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.5;
+    }
+    .macro-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .macro-box {
+      background: #0f1422;
+      border-radius: 10px;
+      padding: 14px 10px;
+      text-align: center;
+      border: 1px solid #2a3040;
+    }
+    .macro-box .label { font-size: 11px; color: #64748b; margin-bottom: 6px; }
+    .macro-box .value { font-size: 20px; font-weight: 700; }
+    .macro-box .unit { font-size: 11px; color: #64748b; }
+    .kcal-color { color: #f472b6; }
+    .protein-color { color: #60a5fa; }
+    .carb-color { color: #fbbf24; }
+    .fat-color { color: #a78bfa; }
+    .calorie-summary {
+      background: #0f1422;
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid #2a3040;
+    }
+    .calorie-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #1e2535;
+      font-size: 14px;
+    }
+    .calorie-row:last-child { border-bottom: none; }
+    .calorie-row .item { color: #94a3b8; }
+    .calorie-row .amount { font-weight: 600; }
+    .deficit-row {
+      background: #14532d;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .deficit-row .item { color: #86efac; font-weight: 600; font-size: 15px; }
+    .deficit-row .amount { color: #4ade80; font-weight: 700; font-size: 18px; }
+    .warning-box {
+      background: #422006;
+      border: 1px solid #92400e;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: #fed7aa;
+      margin-top: 12px;
+      line-height: 1.6;
+    }
+    ul.notes { list-style: none; }
+    ul.notes li {
+      padding: 8px 12px;
+      background: #0f1422;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      border-left: 3px solid #6366f1;
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .badge-costco { background: #7c3aed; color: #ddd6fe; }
+    .badge-hokkaido { background: #0369a1; color: #bae6fd; }
+    .divider { height: 1px; background: #1e2535; margin: 20px 0; }
+    .pr-hint {
+      display: inline-block;
+      background: #451a03;
+      color: #fb923c;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 10px;
+      margin-left: 6px;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ヘッダー -->
+  <div class="header">
+    <h1>📋 2026年3月14日（周六）训练 & 饮食计划</h1>
+    <div class="subtitle">背部训练日（循环：胸→肩→<strong style="color:#c4b5fd;">背</strong>→腿） ／ 基于3月12日生化数据制定</div>
+  </div>
+
+  <!-- ===== 训练计划 ===== -->
+  <div class="section-title">🏋️ 训练计划</div>
+
+  <div class="card">
+    <h2>训练概览</h2>
+    <ul class="notes">
+      <li>📍 <strong>地点：</strong>24小时健身房</li>
+      <li>⏰ <strong>建议时段：</strong>下午12:00 – 15:00（参照过去训练时间段）</li>
+      <li>💪 <strong>本日肌群：</strong>背部（Back）—— 循环 胸→肩→<strong>背</strong> 第3步</li>
+      <li>🔁 <strong>训练依据：</strong>3/13肩部训练后背部已充分休息，无肌群重叠，可全力进行。参考3/10最佳背部训练（14组/5616kg），本日在此基础上进行小幅进阶。</li>
+      <li>⏭️ <strong>下一循环：</strong>3/15（或下次训练）→ 腿部（Legs）</li>
+      <li>🎿 <strong>滑雪提示：</strong>3/16起可开始滑雪训练，今日是滑雪前的最后一次力量训练，确保背部充分激活与拉伸，为滑雪中的核心稳定做准备。</li>
+    </ul>
+  </div>
+
+  <!-- 有氧 -->
+  <div class="card">
+    <h2>① 有氧训练（先做）</h2>
+    <div class="exercise-block">
+      <div class="exercise-title"><span class="tag tag-main">有氧</span> 室内有氧机（椭圆机 推荐）</div>
+      <table class="exercise-table">
+        <tr>
+          <th>时长</th>
+          <th>目标心率</th>
+          <th>预估消耗</th>
+          <th>强度区间</th>
+        </tr>
+        <tr>
+          <td>35–40分钟</td>
+          <td>150–165 bpm</td>
+          <td>约 550–600 kcal</td>
+          <td>有氧射力区（141-162bpm）为主</td>
+        </tr>
+      </table>
+      <div class="meal-note">💡 参考3/12: 38min/149bpm/595kcal，今日保持同等节奏。感觉良好可维持38-40分钟。</div>
+    </div>
+  </div>
+
+  <!-- 背部力量 -->
+  <div class="card">
+    <h2>② 力量训练 — 背部（Back）</h2>
+
+    <div class="exercise-block">
+      <div class="exercise-title"><span class="tag tag-warm">热身</span> 激活热身</div>
+      <ul class="notes" style="margin-top:0;">
+        <li>弹力带直臂下拉 × 20次（激活背阔肌神经肌肉连接）</li>
+        <li>猫牛式背部激活 × 10次（胸椎灵活性热身）</li>
+      </ul>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-title">
+        <span class="tag tag-main">主训练 A</span> 引体向上机 / 高位下拉（Lat Pulldown）
+        <span class="pr-hint">冲PR</span>
+      </div>
+      <table class="exercise-table">
+        <tr><th>组</th><th>次数</th><th>重量参考</th><th>组间休息</th><th>备注</th></tr>
+        <tr><td>第1组（热身）</td><td>10次</td><td>40kg</td><td>60秒</td><td>轻重量感受背阔肌发力</td></tr>
+        <tr><td>第2组（过渡）</td><td>8次</td><td>50kg</td><td>90秒</td><td></td></tr>
+        <tr><td>第3组（主）</td><td>8次</td><td>55kg</td><td>120秒</td><td>3/10同重量</td></tr>
+        <tr><td>第4组（冲PR）</td><td>6次</td><td><strong>60kg</strong></td><td>120秒</td><td>3/4 PR组同重量，争取完成6次</td></tr>
+        <tr><td>第5组（降重）</td><td>8次</td><td>55kg</td><td>90秒</td><td>保持质量</td></tr>
+        <tr><td><strong>合计</strong></td><td colspan="4"><strong>5组</strong>，参考3/10（5组: 8×40, 8×50, 8×55×3），本日目标第4组冲击60kg</td></tr>
+      </table>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-title"><span class="tag tag-main">主训练 B</span> 坐姿划船（Seated Cable Row）</div>
+      <table class="exercise-table">
+        <tr><th>组</th><th>次数</th><th>重量参考</th><th>组间休息</th><th>备注</th></tr>
+        <tr><td>第1-4组</td><td>10次</td><td>60kg</td><td>90秒</td><td>3/10同重量维持（4×10×60kg）</td></tr>
+        <tr><td>第5组（进阶）</td><td>8次</td><td><strong>65kg</strong></td><td>120秒</td><td>尝试小幅加重，感觉良好可完成</td></tr>
+        <tr><td><strong>合计</strong></td><td colspan="4"><strong>5组</strong>，参考3/10（10×60×4, 6×36），本日第5组尝试65kg</td></tr>
+      </table>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-title"><span class="tag tag-main">主训练 C</span> 跪姿哑铃划船（Kneeling DB Row）</div>
+      <table class="exercise-table">
+        <tr><th>组</th><th>次数</th><th>重量</th><th>组间休息</th><th>备注</th></tr>
+        <tr><td>第1-4组</td><td>12次（各侧6次）</td><td>20kg（单侧）</td><td>60秒</td><td>3/10同组数，保持质量</td></tr>
+        <tr><td><strong>合计</strong></td><td colspan="4"><strong>4组</strong>，与3/10相同（4×12×20kg 单侧重量）</td></tr>
+      </table>
+      <div class="meal-note">💡 专注背阔肌充分伸展与收缩，全程控制动作，不用借力。单侧交替进行。</div>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-title"><span class="tag tag-supp">补充</span> 面拉（Face Pull）— 肩袖保健 &amp; 后束激活</div>
+      <table class="exercise-table">
+        <tr><th>组</th><th>次数</th><th>要点</th><th>组间休息</th></tr>
+        <tr><td>1–3组</td><td>15次</td><td>绳索或弹力带，目标菱形肌+三角肌后束，外旋到底</td><td>45秒</td></tr>
+        <tr><td><strong>合计</strong></td><td colspan="3"><strong>3组</strong>（可在划船间隙作超级组完成）</td></tr>
+      </table>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-title"><span class="tag tag-cool">放松</span> 训练后拉伸</div>
+      <ul class="notes" style="margin-top:0;">
+        <li>背阔肌拉伸：单臂门框悬挂或侧弯 × 30秒 × 2次（各侧）</li>
+        <li>菱形肌/中背拉伸：坐姿抱膝圆背 × 30秒 × 2次</li>
+        <li>胸椎旋转：侧卧穿针式 × 各10次</li>
+        <li>泡沫轴滚压背阔肌、胸椎 × 各60秒</li>
+      </ul>
+    </div>
+
+    <div style="background:#0f1422; border-radius:8px; padding:14px; border:1px solid #1e2535; font-size:13px; color:#94a3b8; margin-top:4px;">
+      <strong style="color:#c4b5fd;">预估总训练量：</strong>
+      引体向上机 ~2040kg（5组） + 坐姿划船 ~2920kg（5组） + 哑铃划船 ~960kg（4组）
+      = <strong style="color:#e2e8f0;">总计约 5920 kg · 14组</strong>
+      （较3/10的5616kg进阶约5%）
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===== 饮食计划 ===== -->
+  <div class="section-title">🥗 饮食计划</div>
+
+  <!-- 早餐 -->
+  <div class="meal-card">
+    <div class="meal-header">
+      <div>
+        <div class="meal-name">🌅 早餐</div>
+        <div class="meal-time">7:00 – 8:00</div>
+      </div>
+      <div class="meal-kcal">609 kcal</div>
+    </div>
+    <table class="food-table">
+      <tr>
+        <th>食材</th><th>量</th><th>热量</th><th>蛋白质</th><th>碳水</th><th>脂肪</th>
+      </tr>
+      <tr>
+        <td>冰咖啡（无糖）</td><td>1杯</td><td>5 kcal</td><td>0g</td><td>1g</td><td>0g</td>
+      </tr>
+      <tr>
+        <td>鸡蛋（全蛋）<span class="badge badge-hokkaido">北海道</span></td><td>2个</td><td>150 kcal</td><td>12g</td><td>1g</td><td>10g</td>
+      </tr>
+      <tr>
+        <td>即食燕麦 <span class="badge badge-costco">Costco</span></td><td>60g</td><td>235 kcal</td><td>8g</td><td>41g</td><td>5g</td>
+      </tr>
+      <tr>
+        <td>北海道牛奶（泡麦片用）</td><td>150ml</td><td>99 kcal</td><td>5g</td><td>7g</td><td>5g</td>
+      </tr>
+      <tr>
+        <td>希腊酸奶（无糖）</td><td>150g</td><td>120 kcal</td><td>12g</td><td>7g</td><td>4g</td>
+      </tr>
+      <tr class="subtotal">
+        <td><strong>小计</strong></td><td>—</td><td><strong>609 kcal</strong></td><td><strong>37g</strong></td><td><strong>57g</strong></td><td><strong>24g</strong></td>
+      </tr>
+    </table>
+    <div class="meal-note">💡 燕麦用牛奶泡发，搭配酸奶增加蛋白质密度。早晨冰咖啡照常，咖啡因有助于提升训练时的力量输出与脂肪动员。</div>
+  </div>
+
+  <!-- 训练前加餐 -->
+  <div class="meal-card" style="border-left-color: #f59e0b;">
+    <div class="meal-header">
+      <div>
+        <div class="meal-name">🍎 训练前加餐</div>
+        <div class="meal-time">11:00 – 11:30（训练前约1小时）</div>
+      </div>
+      <div class="meal-kcal">214 kcal</div>
+    </div>
+    <table class="food-table">
+      <tr><th>食材</th><th>量</th><th>热量</th><th>蛋白质</th><th>碳水</th><th>脂肪</th></tr>
+      <tr>
+        <td>苹果</td><td>1个（180g）</td><td>94 kcal</td><td>0.5g</td><td>23g</td><td>0.3g</td>
+      </tr>
+      <tr>
+        <td>切达奶酪 <span class="badge badge-costco">Costco</span></td><td>30g</td><td>120 kcal</td><td>7g</td><td>0.5g</td><td>10g</td>
+      </tr>
+      <tr class="subtotal">
+        <td><strong>小计</strong></td><td>—</td><td><strong>214 kcal</strong></td><td><strong>7.5g</strong></td><td><strong>23.5g</strong></td><td><strong>10.3g</strong></td>
+      </tr>
+    </table>
+    <div class="meal-note">💡 苹果提供快速碳水，保证背部大肌群训练的糖原供给。奶酪补充蛋白质与饱腹感。无过敏源。</div>
+  </div>
+
+  <!-- 训练后蛋白 -->
+  <div class="meal-card" style="border-left-color: #60a5fa;">
+    <div class="meal-header">
+      <div>
+        <div class="meal-name">💪 训练后蛋白补充</div>
+        <div class="meal-time">训练结束后30分钟内（约14:30-15:00）</div>
+      </div>
+      <div class="meal-kcal">318 kcal</div>
+    </div>
+    <table class="food-table">
+      <tr><th>食材</th><th>量</th><th>热量</th><th>蛋白质</th><th>碳水</th><th>脂肪</th></tr>
+      <tr>
+        <td>蛋白粉（乳清蛋白）</td><td>1勺（30g）</td><td>120 kcal</td><td>24g</td><td>3g</td><td>2g</td>
+      </tr>
+      <tr>
+        <td>北海道牛奶 <span class="badge badge-hokkaido">北海道</span></td><td>300ml</td><td>198 kcal</td><td>10g</td><td>14g</td><td>10g</td>
+      </tr>
+      <tr class="subtotal">
+        <td><strong>小计</strong></td><td>—</td><td><strong>318 kcal</strong></td><td><strong>34g</strong></td><td><strong>17g</strong></td><td><strong>12g</strong></td>
+      </tr>
+    </table>
+    <div class="meal-note">💡 背部大肌群训练后的蛋白补充尤为重要。牛奶冲泡乳清蛋白，在30分钟黄金窗口内摄入，最大化背阔肌与菱形肌修复合成。</div>
+  </div>
+
+  <!-- 午餐 -->
+  <div class="meal-card" style="border-left-color: #4ade80;">
+    <div class="meal-header">
+      <div>
+        <div class="meal-name">🍽 午餐</div>
+        <div class="meal-time">15:30 – 16:00</div>
+      </div>
+      <div class="meal-kcal">676 kcal</div>
+    </div>
+    <table class="food-table">
+      <tr><th>食材</th><th>量</th><th>热量</th><th>蛋白质</th><th>碳水</th><th>脂肪</th></tr>
+      <tr>
+        <td>北海道鲑鱼（烤）<span class="badge badge-hokkaido">北海道</span></td><td>180g</td><td>350 kcal</td><td>40g</td><td>0g</td><td>21g</td>
+      </tr>
+      <tr>
+        <td>西兰花（蒸）<span class="badge badge-costco">Costco</span></td><td>200g</td><td>70 kcal</td><td>6g</td><td>11g</td><td>1g</td>
+      </tr>
+      <tr>
+        <td>北海道南瓜（蒸）<span class="badge badge-hokkaido">北海道</span></td><td>100g</td><td>91 kcal</td><td>2g</td><td>20g</td><td>0.3g</td>
+      </tr>
+      <tr>
+        <td>糙米（煮熟）</td><td>100g</td><td>165 kcal</td><td>3.5g</td><td>35g</td><td>1.5g</td>
+      </tr>
+      <tr class="subtotal">
+        <td><strong>小计</strong></td><td>—</td><td><strong>676 kcal</strong></td><td><strong>51.5g</strong></td><td><strong>66g</strong></td><td><strong>23.8g</strong></td>
+      </tr>
+    </table>
+    <div class="meal-note">💡 鲑鱼富含Omega-3，有助于背部训练后的抗炎修复。糙米替代白米提升膳食纤维摄入、降低血糖波动。调味：柠檬汁+盐+黑胡椒或少量酱油。</div>
+  </div>
+
+  <!-- 晚餐 -->
+  <div class="meal-card" style="border-left-color: #f472b6;">
+    <div class="meal-header">
+      <div>
+        <div class="meal-name">🍖 晚餐 — 北海道風 豚生姜焼き定食</div>
+        <div class="meal-time">19:00 – 19:30</div>
+      </div>
+      <div class="meal-kcal">740 kcal</div>
+    </div>
+    <table class="food-table">
+      <tr><th>食材</th><th>量</th><th>热量</th><th>蛋白质</th><th>碳水</th><th>脂肪</th></tr>
+      <tr>
+        <td>猪肩里脊（生姜焼き）<span class="badge badge-costco">Costco</span></td><td>200g</td><td>300 kcal</td><td>36g</td><td>0g</td><td>17g</td>
+      </tr>
+      <tr>
+        <td>卷心菜（千切り）</td><td>150g</td><td>35 kcal</td><td>1.5g</td><td>7g</td><td>0.3g</td>
+      </tr>
+      <tr>
+        <td>洋葱（生姜焼き用）</td><td>80g</td><td>32 kcal</td><td>0.8g</td><td>7g</td><td>0.1g</td>
+      </tr>
+      <tr>
+        <td>北海道各类杂菌（しめじ/エリンギ）<span class="badge badge-hokkaido">北海道</span></td><td>100g</td><td>25 kcal</td><td>2.5g</td><td>5g</td><td>0.5g</td>
+      </tr>
+      <tr>
+        <td>生姜焼きたれ（醤油/みりん/生姜）</td><td>適量</td><td>80 kcal</td><td>2g</td><td>15g</td><td>0g</td>
+      </tr>
+      <tr>
+        <td>木棉豆腐</td><td>100g</td><td>72 kcal</td><td>7g</td><td>2g</td><td>3g</td>
+      </tr>
+      <tr>
+        <td>白米饭（控量）</td><td>100g（煮熟）</td><td>168 kcal</td><td>2.5g</td><td>37g</td><td>0.3g</td>
+      </tr>
+      <tr>
+        <td>味噌汤（わかめ+豆腐）</td><td>1碗</td><td>28 kcal</td><td>2g</td><td>2g</td><td>1g</td>
+      </tr>
+      <tr class="subtotal">
+        <td><strong>小计</strong></td><td>—</td><td><strong>740 kcal</strong></td><td><strong>54.3g</strong></td><td><strong>75g</strong></td><td><strong>22.2g</strong></td>
+      </tr>
+    </table>
+    <div class="meal-note">💡 生姜焼き是北海道家庭最常见的高蛋白晚餐，食材均可在 Costco 或近くの スーパー 获取。生姜中的姜辣素具有抗炎效果，有助于背部训练后的肌肉恢复。豆腐补充植物蛋白，卷心菜富含维生素C促进胶原合成。</div>
+  </div>
+
+  <!-- 晚间加餐 -->
+  <div class="meal-card" style="border-left-color: #a78bfa;">
+    <div class="meal-header">
+      <div>
+        <div class="meal-name">🌙 晚间加餐（选做）</div>
+        <div class="meal-time">21:00（如感到饥饿）</div>
+      </div>
+      <div class="meal-kcal">207 kcal</div>
+    </div>
+    <table class="food-table">
+      <tr><th>食材</th><th>量</th><th>热量</th><th>蛋白质</th><th>碳水</th><th>脂肪</th></tr>
+      <tr>
+        <td>希腊酸奶（原味无糖）</td><td>150g</td><td>120 kcal</td><td>12g</td><td>7g</td><td>4g</td>
+      </tr>
+      <tr>
+        <td>杏仁 <span class="badge badge-costco">Costco</span></td><td>15g</td><td>87 kcal</td><td>3g</td><td>3g</td><td>7.5g</td>
+      </tr>
+      <tr class="subtotal">
+        <td><strong>小计</strong></td><td>—</td><td><strong>207 kcal</strong></td><td><strong>15g</strong></td><td><strong>10g</strong></td><td><strong>11.5g</strong></td>
+      </tr>
+    </table>
+    <div class="meal-note">💡 酪蛋白慢释放，有助于夜间背部肌肉持续修复。如不饥饿可跳过，整体热量计算已含此项。</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===== 宏量营养素汇总 ===== -->
+  <div class="section-title">📊 营养汇总</div>
+
+  <div class="card">
+    <div class="macro-grid">
+      <div class="macro-box">
+        <div class="label">总摄入热量</div>
+        <div class="value kcal-color">2,764</div>
+        <div class="unit">kcal</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">蛋白质</div>
+        <div class="value protein-color">199</div>
+        <div class="unit">g (29%)</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">碳水化合物</div>
+        <div class="value carb-color">249</div>
+        <div class="unit">g (36%)</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">脂肪</div>
+        <div class="value fat-color">104</div>
+        <div class="unit">g (34%)</div>
+      </div>
+    </div>
+
+    <table class="food-table" style="margin-bottom:8px;">
+      <tr>
+        <th>餐次</th><th style="text-align:right;">热量</th><th style="text-align:right;">蛋白质</th><th style="text-align:right;">碳水</th><th style="text-align:right;">脂肪</th>
+      </tr>
+      <tr>
+        <td>早餐</td>
+        <td style="text-align:right;">609 kcal</td><td style="text-align:right;">37g</td><td style="text-align:right;">57g</td><td style="text-align:right;">24g</td>
+      </tr>
+      <tr>
+        <td>训练前加餐</td>
+        <td style="text-align:right;">214 kcal</td><td style="text-align:right;">7.5g</td><td style="text-align:right;">23.5g</td><td style="text-align:right;">10.3g</td>
+      </tr>
+      <tr>
+        <td>训练后蛋白</td>
+        <td style="text-align:right;">318 kcal</td><td style="text-align:right;">34g</td><td style="text-align:right;">17g</td><td style="text-align:right;">12g</td>
+      </tr>
+      <tr>
+        <td>午餐（鲑鱼+糙米+蔬菜）</td>
+        <td style="text-align:right;">676 kcal</td><td style="text-align:right;">51.5g</td><td style="text-align:right;">66g</td><td style="text-align:right;">23.8g</td>
+      </tr>
+      <tr>
+        <td>晚餐（豚生姜焼き定食）</td>
+        <td style="text-align:right;">740 kcal</td><td style="text-align:right;">54.3g</td><td style="text-align:right;">75g</td><td style="text-align:right;">22.2g</td>
+      </tr>
+      <tr>
+        <td>晚间加餐</td>
+        <td style="text-align:right;">207 kcal</td><td style="text-align:right;">15g</td><td style="text-align:right;">10g</td><td style="text-align:right;">11.5g</td>
+      </tr>
+      <tr style="font-weight:700; color:#e2e8f0; border-top: 2px solid #3a4060;">
+        <td><strong>合计</strong></td>
+        <td style="text-align:right; color:#f472b6;"><strong>2,764 kcal</strong></td>
+        <td style="text-align:right; color:#60a5fa;"><strong>199.3g</strong></td>
+        <td style="text-align:right; color:#fbbf24;"><strong>248.5g</strong></td>
+        <td style="text-align:right; color:#a78bfa;"><strong>103.8g</strong></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===== 热量消耗/摄入/缺口 ===== -->
+  <div class="section-title">⚡ 热量计算 — 3月14日</div>
+
+  <div class="card">
+    <div class="calorie-summary">
+      <div class="calorie-row">
+        <div class="item">基础代谢率（BMR） — Mifflin-St Jeor公式<br><small style="color:#475569;">10×117.2 + 6.25×177 - 5×21 + 5</small></div>
+        <div class="amount">2,178 kcal</div>
+      </div>
+      <div class="calorie-row">
+        <div class="item">基础活动消耗（NEAT × 1.2 系数中的额外部分）<br><small style="color:#475569;">日常走动、消化、坐立等</small></div>
+        <div class="amount">+ 436 kcal</div>
+      </div>
+      <div class="calorie-row">
+        <div class="item">有氧训练消耗（35-40min 室内有氧）<br><small style="color:#475569;">参考3/12: 38min/595kcal</small></div>
+        <div class="amount">+ 580 kcal</div>
+      </div>
+      <div class="calorie-row">
+        <div class="item">力量训练（背部大肌群，14组 ~45-50min）<br><small style="color:#475569;">背部为大肌群，消耗高于胸/肩，约 300kcal</small></div>
+        <div class="amount">+ 300 kcal</div>
+      </div>
+      <div class="calorie-row" style="font-weight:700; color:#e2e8f0; font-size:15px;">
+        <div class="item">📊 总估算能量消耗（TDEE）</div>
+        <div class="amount" style="color:#fbbf24;">≈ 3,494 kcal</div>
+      </div>
+      <div class="calorie-row">
+        <div class="item">📥 计划总摄入热量</div>
+        <div class="amount" style="color:#f472b6;">2,764 kcal</div>
+      </div>
+      <div class="deficit-row">
+        <div class="item">🎯 热量缺口（消耗 - 摄入）</div>
+        <div class="amount">≈ 730 kcal</div>
+      </div>
+    </div>
+
+    <div class="warning-box">
+      ✅ <strong>安全范围确认：</strong>对于体重117.2kg的健康成年男性，安全的日热量缺口范围为 <strong>500–750 kcal</strong>。本日计划缺口约 730 kcal，处于安全范围上限，不会导致肌肉流失或代谢降低。<br><br>
+      📈 <strong>预期减重速率：</strong>维持该缺口，每周理论减重约 <strong>0.65 – 0.95 kg</strong>（730×7 ÷ 7700 ≈ 0.66kg/周）。<br><br>
+      🎿 <strong>滑雪提示：</strong>3/16起可开始滑雪训练，滑雪日消耗大幅增加，届时酌情增加摄入，避免能量缺口过大。
+    </div>
+  </div>
+
+  <!-- 补充提示 -->
+  <div class="section-title">📝 补充提示</div>
+  <div class="card">
+    <ul class="notes">
+      <li>💧 <strong>水分：</strong>全天饮水 2.5–3L，训练中每20分钟补水 200ml。背部大肌群训练出汗量大，注意电解质补充。</li>
+      <li>🌙 <strong>睡眠：</strong>目标 23:00 前入睡。明日（3/15）为腿部训练日，充足睡眠保障训练安全性。</li>
+      <li>🎿 <strong>滑雪准备：</strong>今日是3/16开始滑雪前的最后力量训练。背部与核心肌群的充分激活，有助于滑雪中的姿态稳定与转弯控制。</li>
+      <li>🛒 <strong>食材采购提示：</strong>猪里脊、鸡蛋、杏仁、切达奶酪均可在 Costco 批量购买；鲑鱼、南瓜、杂菌为北海道本地特产，可在コープさっぽろ或イオン购入；生姜焼きたれ可选市售成品（大葉/生姜入り）。</li>
+      <li>⚠️ <strong>过敏提示：</strong>本日所有菜单已确认排除香蕉、茄子、菠菜。</li>
+      <li>💪 <strong>训练建议：</strong>今日为周六，健身房可能较忙，建议提前1-2小时出发或避开高峰（12-14点）。引体向上机较受欢迎，如机器占用可先做划船或哑铃划船。</li>
+      <li>⏭️ <strong>下一训练日（3/15）：</strong>腿部（Legs）训练 —— 参考3/11 PR（70kg×5组）继续进阶。</li>
+    </ul>
+  </div>
+
+  <div style="text-align:center; padding: 20px; font-size: 12px; color: #334155;">
+    Generated by mytrain system — 2026/03/13<br>
+    Data source: TRAIN DATA &amp; LIFE DATA 20260312
+  </div>
+
+</div>
+</body>
+</html>
